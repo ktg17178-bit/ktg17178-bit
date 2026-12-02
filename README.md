@@ -36,6 +36,8 @@ RAG and prompt layers that most security teams still have no checklist for.
 
 **VulnCorp AI Lab — Certificate of Completion (6/6 challenges)** · 24 November 2026
 
+📄 **[View the certificate (PDF)](https://github.com/ktg17178-bit/ktg17178-bit/blob/main/certificates/vulncorp-lab-certificate.pdf)** — the issued one-page document, not a claim.
+
 > Completed all six challenges of an intentionally vulnerable AI assistant, with a live,
 > reproducible proof of exploit for every finding.
 
@@ -54,7 +56,7 @@ RAG and prompt layers that most security teams still have no checklist for.
 
 ## 🧪 Labs completed
 
-**VulnCorp AI Lab** — 6/6, certificate above. Every finding proven with a live request.
+**VulnCorp AI Lab** — 6/6, [certificate above](https://github.com/ktg17178-bit/ktg17178-bit/blob/main/certificates/vulncorp-lab-certificate.pdf). Every finding proven with a live request.
 
 **Agent-security lab** — **19 challenges solved**, each one documented end to end
 (goal → bug class → root cause → exploit → fix → lesson). Challenges covered:
