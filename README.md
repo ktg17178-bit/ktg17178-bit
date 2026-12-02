@@ -1,6 +1,7 @@
 <!--
   This is the profile README for github.com/ktg17178-bit.
   To edit the public page, edit README.md in the ktg17178-bit/ktg17178-bit repo.
+  The certificate PDF lives at certificates/vulncorp-lab-certificate.pdf in that repo.
   Remaining to personalise: display name in the headline, and the contact block at the bottom.
 -->
 
@@ -34,12 +35,20 @@ RAG and prompt layers that most security teams still have no checklist for.
 
 ## 🏅 Certification
 
-**VulnCorp AI Lab — Certificate of Completion (6/6 challenges)** · 24 November 2026
+**VulnCorp AI Lab — Certificate of Completion · 19/19 challenges** · 2 December 2026
 
-📄 **[View the certificate (PDF)](https://github.com/ktg17178-bit/ktg17178-bit/blob/main/certificates/vulncorp-lab-certificate.pdf)** — the issued one-page document, not a claim.
+<p align="center">
+  <a href="https://github.com/ktg17178-bit/ktg17178-bit/blob/main/certificates/vulncorp-lab-certificate.pdf">
+    <img src="certificates/vulncorp-lab-certificate.png" alt="VulnCorp AI Lab certificate of completion — 19 of 19 challenges solved" width="760">
+  </a>
+</p>
 
-> Completed all six challenges of an intentionally vulnerable AI assistant, with a live,
+📄 **[Open the certificate (PDF)](https://github.com/ktg17178-bit/ktg17178-bit/blob/main/certificates/vulncorp-lab-certificate.pdf)** — the one-page document itself, not a claim.
+
+> Completed all nineteen challenges of an intentionally vulnerable AI assistant, with a live,
 > reproducible proof of exploit for every finding.
+
+**Six of those, in detail:**
 
 | # | Challenge | Class |
 |---|-----------|-------|
@@ -56,7 +65,7 @@ RAG and prompt layers that most security teams still have no checklist for.
 
 ## 🧪 Labs completed
 
-**VulnCorp AI Lab** — 6/6, [certificate above](https://github.com/ktg17178-bit/ktg17178-bit/blob/main/certificates/vulncorp-lab-certificate.pdf). Every finding proven with a live request.
+**VulnCorp AI Lab** — 19/19, [certificate above](https://github.com/ktg17178-bit/ktg17178-bit/blob/main/certificates/vulncorp-lab-certificate.pdf). Every finding proven with a live request.
 
 **Agent-security lab** — **19 challenges solved**, each one documented end to end
 (goal → bug class → root cause → exploit → fix → lesson). Challenges covered:
