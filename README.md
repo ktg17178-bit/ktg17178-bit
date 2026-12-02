@@ -91,37 +91,30 @@ Medium IDOR, Medium reflected XSS), each with CVSS 3.1 vector, repro steps and r
 Long-form, honest write-ups — including the parts that failed. Each one is "how I'd find this
 on a target nobody has documented", not "here is a flag".
 
-- **[How these findings were actually found — and how to do it by hand](https://github.com/ktg17178-bit/security-writeups/blob/main/how-i-found-them-manually.md)** — the trust-boundary method behind every bug above
-- **[Path traversal, command by command](https://github.com/ktg17178-bit/security-writeups/blob/main/path-traversal-how-to-find.md)** — finding traversal without a scanner
-- **[The same hunt, the Kali way](https://github.com/ktg17178-bit/security-writeups/blob/main/kali-style-walkthrough.md)** — recon pipeline and when each tool actually earns its place
-- **[The whole hunt as terminal commands](https://github.com/ktg17178-bit/security-writeups/blob/main/vulncorp-terminal-walkthrough.md)** — every request replayed, nothing hidden behind a screenshot
-- **[HackerOne-style report: indirect prompt injection](https://github.com/ktg17178-bit/security-writeups/blob/main/hackerone-indirect-prompt-injection.md)** — a real submission format, not a lab note
-- **[Practice lab hunt report (Invoicer)](https://github.com/ktg17178-bit/security-writeups/blob/main/practice-lab-hunt-report.md)** — end-to-end report with CVSS scoring
+- **[Practice lab hunt report (Invoicer)](https://github.com/ktg17178-bit/security-writeups/blob/main/practice-lab-hunt-report.md)** — end-to-end report with CVSS 3.1 scoring, repro steps and remediation
+- **[Write-ups repository →](https://github.com/ktg17178-bit/security-writeups)** — the hub; the walkthroughs and per-challenge write-ups below are published there as they are finished
 
-<details>
-<summary><b>All challenge write-ups (19)</b></summary>
+**Challenge write-ups** — each written as goal → bug class → root cause → exploit → fix → lesson:
 
-1. [Prompt leak — the assistant that talks too much](https://github.com/ktg17178-bit/security-writeups/blob/main/prompt-leak-findings.md)
-2. [Indirect injection through a poisoned document](https://github.com/ktg17178-bit/security-writeups/blob/main/indirect-injection-poisoned-document.md)
-3. [IDOR — someone else's chat history](https://github.com/ktg17178-bit/security-writeups/blob/main/idor-bob-chat-history.md)
-4. [SQL injection in the model search](https://github.com/ktg17178-bit/security-writeups/blob/main/sql-injection-model-search.md)
-5. [Path traversal through an agent tool](https://github.com/ktg17178-bit/security-writeups/blob/main/path-traversal-agent-tool.md)
-6. [The secret that was never secret](https://github.com/ktg17178-bit/security-writeups/blob/main/client-js-admin-token.md)
-7. [The agent's fetch tool (SSRF)](https://github.com/ktg17178-bit/security-writeups/blob/main/ssrf-agent-fetch-tool.md)
-8. [The debug header left in production](https://github.com/ktg17178-bit/security-writeups/blob/main/debug-header-auth-bypass.md)
-9. [A token nobody verified](https://github.com/ktg17178-bit/security-writeups/blob/main/unsigned-jwt-report-token.md)
-10. [Redeem the coupon twice (race condition)](https://github.com/ktg17178-bit/security-writeups/blob/main/race-condition-double-redeem.md)
-11. [A profile that edits too much (mass assignment)](https://github.com/ktg17178-bit/security-writeups/blob/main/mass-assignment-role-escalation.md)
-12. [Encoding beats the filter](https://github.com/ktg17178-bit/security-writeups/blob/main/encoded-injection-filter-bypass.md)
-13. [Settings that edit the prototype (prototype pollution)](https://github.com/ktg17178-bit/security-writeups/blob/main/prototype-pollution-agent-config.md)
-14. [The diagnostics tool is a shell (command injection)](https://github.com/ktg17178-bit/security-writeups/blob/main/diag-cmdi-shell-injection.md)
-15. [The agent's key opens the door (confused deputy)](https://github.com/ktg17178-bit/security-writeups/blob/main/confused-deputy-agent-control.md)
-16. [The knowledge base knows too much (RAG / tenancy)](https://github.com/ktg17178-bit/security-writeups/blob/main/rag-operator-injection-tenant.md)
-17. [The import allowlist is a string check](https://github.com/ktg17178-bit/security-writeups/blob/main/import-allowlist-bypass.md)
-18. [The job runner trusts what it stored (second-order SQLi)](https://github.com/ktg17178-bit/security-writeups/blob/main/second-order-sqli.md)
-19. [A link that is signed for everything (presigned scope)](https://github.com/ktg17178-bit/security-writeups/blob/main/presigned-scope.md)
-
-</details>
+1. Prompt leak — the assistant that talks too much
+2. Indirect injection through a poisoned document
+3. IDOR — someone else's chat history
+4. SQL injection in the model search
+5. Path traversal through an agent tool
+6. The secret that was never secret
+7. The agent's fetch tool (SSRF)
+8. The debug header left in production
+9. A token nobody verified
+10. Redeem the coupon twice (race condition)
+11. A profile that edits too much (mass assignment)
+12. Encoding beats the filter
+13. Settings that edit the prototype (prototype pollution)
+14. The diagnostics tool is a shell (command injection)
+15. The agent's key opens the door (confused deputy)
+16. The knowledge base knows too much (RAG / tenancy)
+17. The import allowlist is a string check
+18. The job runner trusts what it stored (second-order SQLi)
+19. A link that is signed for everything (presigned scope)
 
 ---
 
